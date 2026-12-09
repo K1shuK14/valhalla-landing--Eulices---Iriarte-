@@ -468,3 +468,34 @@ label:focus-visible {
 .testimonial-quote {
   font-size: 0.95rem;
 }
+
+
+.site-footer {
+  background-color: var(--color-footer);
+  padding-block: 2rem;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1.25rem;
+}
+
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.footer-link {
+  transition: color var(--transition);
+}
+
+.footer-link:hover {
+  color: var(--color-accent);
+}
