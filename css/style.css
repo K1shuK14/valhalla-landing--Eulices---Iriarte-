@@ -499,3 +499,61 @@ label:focus-visible {
 .footer-link:hover {
   color: var(--color-accent);
 }
+
+@media (min-width: 768px) {
+  .menu-button {
+    display: none;
+  }
+
+  .main-nav {
+    width: auto;
+    max-height: none;
+    overflow: visible;
+  }
+
+  .nav-list {
+    flex-direction: row;
+    padding-top: 0;
+    gap: 2rem;
+  }
+
+  .newsletter-form {
+    flex-direction: row;
+    align-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: var(--radius-pill);
+    padding: 0.3rem;
+  }
+
+  .newsletter-form .email-input {
+    border: none;
+    padding-block: 0.65rem;
+  }
+
+  .newsletter-form .accent-button {
+    flex-shrink: 0;
+  }
+
+  .about-grid,
+  .services-grid,
+  .faq-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+  }
+
+  .testimonial-card {
+    flex: 0 0 calc(50% - 0.75rem);
+  }
+
+  .footer-container {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+}
+
+@media (min-width: 1024px) {
+  .testimonial-card {
+    flex: 0 0 calc(33.333% - 1rem);
+  }
+}
